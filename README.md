@@ -1,6 +1,6 @@
 # arduclu_CC
 
-A small Python utility for working with Arduino microcontrolers via the command line.
+A small Python utility for working with Arduino microcontrollers via the command line.
 
 ## Features
 
@@ -19,7 +19,7 @@ python arduclu.py --port /dev/ttyUSB0 --baud 9600
 - Python 3.8+
 - pyserial
 
-## Instalation
+## Installation
 
 ```bash
 pip install pyserial
